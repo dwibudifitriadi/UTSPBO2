@@ -153,7 +153,4 @@ public class NamaForm extends JPanel {
 ## Kontribusi
 
 Silakan buat branch baru untuk fitur/perbaikan dan submit pull request.
----
-
-**Dibuat dengan ❤️ untuk Sistem Informasi Akademik**
 
