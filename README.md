@@ -153,15 +153,6 @@ public class NamaForm extends JPanel {
 ## Kontribusi
 
 Silakan buat branch baru untuk fitur/perbaikan dan submit pull request.
-
-## Lisensi
-
-MIT License
-
-## Kontak & Support
-
-Email: support@siakademik.com
-
 ---
 
 **Dibuat dengan ❤️ untuk Sistem Informasi Akademik**
