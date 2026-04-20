@@ -1,0 +1,9 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="SIAcademic:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/SIAcademic_jar</output-path>
+    <root id="archive" name="SIAcademic.jar">
+      <element id="module-output" name="SIAcademic" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/../../mysql-connector-j-9.6.0.jar" path-in-jar="/" />
+    </root>
+  </artifact>
+</component>
